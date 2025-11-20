@@ -1,0 +1,78 @@
+/* Reset default margins */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Full-page background */
+body {
+  background: radial-gradient(circle at top left, #2b1055, #7597de);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* Main box */
+.box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  padding: 30px 40px;
+  border-radius: 20px;
+  text-align: center;
+  width: 330px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+/* Heading */
+h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* Input field */
+input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(0, 200, 255, 0.7);
+}
+
+/* QR Box */
+#qrBox {
+  margin-top: 20px;
+}
+
+#qrBox img {
+  width: 200px;
+  height: 200px;
+  margin-top: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #fff, 0 0 40px currentColor;
+  background: #fff;
+}
